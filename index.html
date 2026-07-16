@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura SoundWave | Your Local Music, Elevated</title>
+    <meta name="description" content="Aura SoundWave is an Apple Music-styled local MP3 player for Android with a real 10-band equalizer and glass UI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    <div class="bg-shape bg-shape-3"></div>
+
+    <header class="glass-header">
+        <div class="container nav-container">
+            <div class="logo">Aura SoundWave 🎵</div>
+            <nav>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#tech">Tech Stack</a></li>
+                </ul>
+            </nav>
+            <a href="https://github.com/Heshan01/Aura-SoundWave" class="btn btn-outline" target="_blank">GitHub</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-in">
+                    <h1 class="hero-title">Your Local Music,<br><span class="gradient-text">Elevated.</span></h1>
+                    <p class="hero-subtitle">An Apple Music–styled local MP3 player for Android, pairing a stunning glass UI with a powerful 10-band equalizer.</p>
+                    <div class="hero-actions">
+                        <a href="https://github.com/Heshan01/Aura-SoundWave" class="btn btn-primary" target="_blank">Download Source</a>
+                        <a href="#features" class="btn btn-secondary">Explore Features</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in delay-1">
+                    <img src="appimages/1 Home.jpg" alt="Aura SoundWave Home Screen" class="hero-image glass-panel">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features container">
+            <div class="section-header fade-in">
+                <h2>Designed for Audiophiles</h2>
+                <p>Everything you need for the perfect offline listening experience.</p>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-card glass-panel fade-in">
+                    <div class="feature-icon">📁</div>
+                    <h3>Local Library</h3>
+                    <p>Scans and plays MP3s stored directly on your device, extracting title, artist, album, and rich album art.</p>
+                </div>
+                
+                <div class="feature-card glass-panel fade-in delay-1">
+                    <div class="feature-icon">🎛️</div>
+                    <h3>10-Band Equalizer</h3>
+                    <p>Take full control of your sound with a real 10-band equalizer, bass booster, and virtualizer strength control.</p>
+                </div>
+                
+                <div class="feature-card glass-panel fade-in delay-2">
+                    <div class="feature-icon">🎚️</div>
+                    <h3>Built-in Presets</h3>
+                    <p>Choose from Flat, Rock, Pop, Jazz, Classical, Acoustic, and many more, or save your own custom settings.</p>
+                </div>
+                
+                <div class="feature-card glass-panel fade-in">
+                    <div class="feature-icon">📝</div>
+                    <h3>Persistent Playlists</h3>
+                    <p>Create and manage your playlists effortlessly. Backed by a robust local Room database so you never lose them.</p>
+                </div>
+                
+                <div class="feature-card glass-panel fade-in delay-1">
+                    <div class="feature-icon">📱</div>
+                    <h3>Background Playback</h3>
+                    <p>Powered by AndroidX Media3 with a foreground service, complete with system notification controls.</p>
+                </div>
+                
+                <div class="feature-card glass-panel fade-in delay-2">
+                    <div class="feature-icon">✨</div>
+                    <h3>Glassmorphism UI</h3>
+                    <p>Built entirely in Jetpack Compose, featuring a gorgeous frosted-glass aesthetic inspired by modern design trends.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery container">
+            <div class="section-header fade-in">
+                <h2>Stunning Interface</h2>
+                <p>A beautiful player that looks as good as it sounds.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <img src="appimages/2 Home.jpg" alt="Aura Player Screen" class="gallery-img glass-panel fade-in">
+                <img src="appimages/3.jpg" alt="Aura Equalizer" class="gallery-img glass-panel fade-in delay-1">
+                <img src="appimages/4.jpg" alt="Aura Library" class="gallery-img glass-panel fade-in delay-2">
+                <img src="appimages/5.jpg" alt="Aura Playlists" class="gallery-img glass-panel fade-in delay-3">
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tech" class="tech-stack container">
+            <div class="glass-panel tech-card fade-in">
+                <div class="tech-content">
+                    <h2>Powered by Modern Android</h2>
+                    <ul class="tech-list">
+                        <li><strong>Language:</strong> Kotlin</li>
+                        <li><strong>UI:</strong> Jetpack Compose, Material 3</li>
+                        <li><strong>Playback:</strong> AndroidX Media3 (ExoPlayer)</li>
+                        <li><strong>Persistence:</strong> Room Database, DataStore</li>
+                        <li><strong>Architecture:</strong> MVVM with StateFlow</li>
+                        <li><strong>Images:</strong> Coil & Palette API</li>
+                    </ul>
+                </div>
+                <div class="tech-image">
+                    <img src="appimages/6.jpg" alt="Aura Tech" class="tech-mockup glass-panel">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Aura SoundWave 🎵</div>
+            <p>Built for Android &copy; 2026. Open Sourced under MIT License.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Heshan01/Aura-SoundWave" target="_blank">GitHub Repository</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
